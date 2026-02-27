@@ -10,7 +10,7 @@ MONGO_URI = "mongodb+srv://test:1234@cluster0.vvrfz7s.mongodb.net/?appName=Clust
 client = MongoClient(MONGO_URI)
 db = client["student_db"]
 collection = db["students"]
-
+#changes for master-2 testing
 @app.route("/", methods=["GET", "POST"])
 def submit_form():
     if request.method == "POST":
